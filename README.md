@@ -9,7 +9,7 @@ Requires PHP: 8.2
 License: GPLv2 or later  
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
-Now you don't need to add friends as users to the blog in order to let them preview your drafts
+Now you don't need to add friends as users to the blog in order to let them preview your drafts.
 
 ## Description
 This plugin generates a unique link you can send to a friend so they can read a post before you publish it. The link works for someone who is not logged in and has no account, it only ever opens the one post it was issued for, and it stops working by itself when the time you set runs out.
