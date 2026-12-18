@@ -1,22 +1,13 @@
 {
 	"$schema": "https://schemas.wp.org/trunk/wp-env.json",
 	"core": null,
-	"plugins": [
-		"."
-	],
+	"plugins": [ "." ],
 	"phpVersion": "8.2",
+	"testsEnvironment": false,
 	"port": 8900,
-	"testsPort": 8901,
 	"config": {
 		"WP_DEBUG": true,
 		"WP_DEBUG_DISPLAY": true,
 		"SCRIPT_DEBUG": true
-	},
-	"env": {
-		"tests": {
-			"config": {
-				"WP_DEBUG": true
-			}
-		}
 	}
 }
